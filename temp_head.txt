@@ -1,0 +1,40 @@
+import os
+import io
+import json
+from typing import List, Dict, Tuple
+
+import streamlit as st
+from google import genai
+
+# Optional parsers (installed via requirements)
+from PyPDF2 import PdfReader
+from docx import Document as DocxDocument
+from pptx import Presentation
+from openpyxl import load_workbook
+
+
+# -----------------------------
+# App Config
+# -----------------------------
+st.set_page_config(page_title="IT Sales Assistant", page_icon="💼", layout="wide")
+st.title("💼 IT Sales Assistant Chatbot")
+st.caption("Sell servers, storage, and IT solutions with an AI copilot")
+
+
+# -----------------------------
+# Sidebar Controls
+# -----------------------------
+with st.sidebar:
+    st.subheader("Settings")
+    api_key_input = st.text_input("Google AI API Key", type="password")
+
+    st.markdown("---")
+    st.subheader("Sales Context")
+    region = st.selectbox("Region/Currency", ["USD", "EUR", "GBP", "IDR"], index=0)
+    target_margin = st.slider("Target margin %", min_value=5, max_value=50, value=20, step=1)
+    max_recos = st.slider("Max recommendations", min_value=1, max_value=8, value=4)
+    focus_area = st.multiselect(
+        "Focus areas",
+        ["Servers", "Storage", "Networking", "Virtualization", "Backup/DR", "Security"],
+        default=["Servers", "Storage"],
+    )

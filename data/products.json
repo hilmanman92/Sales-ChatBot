@@ -1,0 +1,87 @@
+[
+  {
+    "name": "ProLiant DL380 Gen11",
+    "vendor": "HPE",
+    "category": "Servers",
+    "cpu": "2x Intel Xeon Scalable",
+    "ram": "256GB DDR5",
+    "storage": "8x 1.92TB SSD (RAID 10)",
+    "network": "4x10GbE + 2x1GbE",
+    "use_cases": ["virtualization", "database", "general purpose"],
+    "tags": ["rack", "enterprise", "redundant psu"],
+    "base_price": 14500
+  },
+  {
+    "name": "PowerEdge R750",
+    "vendor": "Dell EMC",
+    "category": "Servers",
+    "cpu": "2x Intel Xeon Gold",
+    "ram": "384GB DDR4",
+    "storage": "10x 1.2TB 10K SAS",
+    "network": "2x10GbE",
+    "use_cases": ["database", "virtualization", "analytics"],
+    "tags": ["rack", "balanced", "enterprise"],
+    "base_price": 15900
+  },
+  {
+    "name": "ThinkSystem SR650",
+    "vendor": "Lenovo",
+    "category": "Servers",
+    "cpu": "2x Intel Xeon Silver",
+    "ram": "128GB DDR4",
+    "storage": "6x 1TB SSD",
+    "network": "2x10GbE",
+    "use_cases": ["branch office", "virtualization", "file services"],
+    "tags": ["rack", "cost-effective"],
+    "base_price": 9800
+  },
+  {
+    "name": "NetApp AFF C250",
+    "vendor": "NetApp",
+    "category": "Storage",
+    "cpu": "controller-based",
+    "ram": "controller-based",
+    "storage": "All-Flash 50TB usable",
+    "network": "FC/iSCSI/NFS",
+    "use_cases": ["vm storage", "database", "file services"],
+    "tags": ["all-flash", "tier1", "snapshot"],
+    "base_price": 42000
+  },
+  {
+    "name": "Dell PowerStore 5200",
+    "vendor": "Dell EMC",
+    "category": "Storage",
+    "cpu": "controller-based",
+    "ram": "controller-based",
+    "storage": "All-Flash 40TB usable",
+    "network": "FC/iSCSI/NFS",
+    "use_cases": ["vm storage", "database"],
+    "tags": ["nvme", "tier1", "compression"],
+    "base_price": 39000
+  },
+  {
+    "name": "Cisco Catalyst 9300",
+    "vendor": "Cisco",
+    "category": "Networking",
+    "cpu": "ASIC",
+    "ram": "switch os",
+    "storage": "n/a",
+    "network": "48x1GbE + 4x10GbE uplinks",
+    "use_cases": ["campus", "branch"],
+    "tags": ["switch", "stackable", "poe"],
+    "base_price": 8700
+  },
+  {
+    "name": "FortiGate 100F",
+    "vendor": "Fortinet",
+    "category": "Networking",
+    "cpu": "security soc",
+    "ram": "appliance",
+    "storage": "appliance",
+    "network": "Firewall + SD-WAN, 10Gb capable",
+    "use_cases": ["security", "sd-wan"],
+    "tags": ["utm", "ips", "vpn"],
+    "base_price": 5200
+  }
+]
+
